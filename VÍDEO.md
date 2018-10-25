@@ -1,1 +1,1 @@
-![](https://github.com/bdoblev/Thief-Unlock-my-door/blob/9101e629028a65b5b7cd0d1b30b0965a9ff85f8b/Thief%2C%20UNLOCK-MY-DOOR_lowquality.mp4)
+https://github.com/bdoblev/Thief-Unlock-my-door/blob/9101e629028a65b5b7cd0d1b30b0965a9ff85f8b/Thief%2C%20UNLOCK-MY-DOOR_lowquality.mp4

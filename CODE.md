@@ -1,1 +1,1 @@
-![](https://github.com/bdoblev/Thief-Unlock-my-door/blob/master/CODE)
+https://github.com/bdoblev/Thief-Unlock-my-door/blob/master/CODE

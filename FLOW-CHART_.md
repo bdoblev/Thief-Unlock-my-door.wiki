@@ -1,1 +1,1 @@
-![](https://github.com/bdoblev/Thief-Unlock-my-door/blob/master/flowchart-thief.pdf)
+https://github.com/bdoblev/Thief-Unlock-my-door/blob/master/flowchart-thief.jpg
